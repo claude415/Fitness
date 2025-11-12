@@ -1,0 +1,310 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "john.doe@example.com",
+      "birthday": "1990-01-01",
+      "segments": ["Segment 1", "Segment 2"],
+      "hasNewsletter": "yes",
+      "firstSeen": "2023-01-01",
+      "lastSeen": "2023-06-15",
+      "nbOrders": 5,
+      "nbReviews": 3,
+      "address": "123 Main St",
+      "city": "Anytown",
+      "state": "CA",
+      "zipcode": "12345",
+      "password": "hashedpassword123",
+      "status": 1
+    },
+    {
+      "id": 2,
+      "firstName": "Jane",
+      "lastName": "Smith",
+      "email": "jane.smith@example.com",
+      "birthday": "1985-05-15",
+      "segments": ["Segment 3"],
+      "hasNewsletter": "no",
+      "firstSeen": "2023-02-01",
+      "lastSeen": "2023-06-14",
+      "nbOrders": 3,
+      "nbReviews": 1,
+      "address": "456 Elm St",
+      "city": "Other City",
+      "state": "NY",
+      "zipcode": "67890",
+      "password": "hashedpassword456",
+      "status": 2
+    },
+    {
+      "id": 3,
+      "firstName": "Alice",
+      "lastName": "Johnson",
+      "email": "alice.johnson@example.com",
+      "birthday": "1992-09-30",
+      "segments": ["Segment 1", "Segment 4"],
+      "hasNewsletter": "yes",
+      "firstSeen": "2023-03-15",
+      "lastSeen": "2023-06-13",
+      "nbOrders": 2,
+      "nbReviews": 2,
+      "address": "789 Oak Ave",
+      "city": "Another Place",
+      "state": "TX",
+      "zipcode": "54321",
+      "password": "hashedpassword789",
+      "status": 3
+    }
+  ],
+  "adminUsers": [
+    {
+      "id": 1,
+      "firstName": "Jane",
+      "lastName": "Smith",
+      "email": "jane.smith@example.com",
+      "birthday": "1985-05-15",
+      "role": 1,
+      "twoFa": true
+    },
+    {
+      "id": 2,
+      "firstName": "Jane2",
+      "lastName": "Smith2",
+      "email": "jane.smith@example.com",
+      "birthday": "1975-05-15",
+      "role": 2,
+      "2fa": false
+    }
+  ],
+  "dashboard": [
+    {}
+  ],
+  "navigation": [
+    {
+      "id": 1,
+      "name": "Dashboard"
+    },
+    {
+      "id": 2,
+      "name": "User Management"
+    },
+    {
+      "id": 3,
+      "name": "Settings"
+    },
+    {
+      "id": 4,
+      "name": "CKEditor"
+    },
+    {
+      "id": 5,
+      "name": "Uploader"
+    },
+    {
+      "id": 6,
+      "name": "Exercises"
+    },
+    {
+      "id": 7,
+      "name": "Programs"
+    },
+    {
+      "id": 8,
+      "name": "Workouts"
+    },
+    {
+      "id": 9,
+      "name": "Equipments"
+    },
+    {
+      "id": 10,
+      "name": "Subscriptions"
+    },
+    {
+      "id": 11,
+      "name": "Payments"
+    },
+    {
+      "id": 12,
+      "name": "Payment Plans"
+    },
+    {
+      "id": 13,
+      "name": "Meal Plans"
+    },
+    {
+      "id": 14,
+      "name": "Recipes"
+    },
+    {
+      "id": 15,
+      "name": "Ingredients"
+    },
+    {
+      "id": 16,
+      "name": "Macronutrients"
+    },
+    {
+      "id": 17,
+      "name": "Nutrition Units"
+    },
+    {
+      "id": 18,
+      "name": "TDEE Multipliers"
+    },
+    {
+      "id": 19,
+      "name": "Macronutrient Allocation Options"
+    }
+  ],
+  "userActivities": [
+    {
+      "id": 1,
+      "userId": 1,
+      "visitId": "string",
+      "properties": {
+        "description": "user created"
+      },
+      "time": "2024-09-24T11:27:20.759Z"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "visitId": "string",
+      "properties": {
+        "description": "user login"
+      },
+      "time": "2024-09-24T11:27:20.759Z"
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "visitId": "string",
+      "properties": {
+        "description": "user subscribed to newsletter"
+      },
+      "time": "2024-09-24T11:27:20.759Z"
+    }
+  ],
+  "paymentSubscriptions": [
+    {
+      "identifier": "a first subscription",
+      "userId": 5,
+      "paymentPlanId": 0,
+      "paymentPlatform": "paypal",
+      "autoRenewStatus": true,
+      "status": "success",
+      "expiresAt": "2024-09-24T12:54:17.354Z",
+      "trial": true,
+      "offerId": 0,
+      "redeemAt": "2024-09-24T12:54:17.354Z",
+      "couponId": 0,
+      "accountHold": true,
+      "paused": true,
+      "cancelledAt": "2024-09-24T12:54:17.354Z",
+      "revokedAt": "2024-09-24T12:54:17.354Z",
+      "id": 1,
+      "createdAt": "2024-09-24T12:54:17.354Z",
+      "updatedAt": "2024-09-24T12:54:17.354Z"
+    }
+  ],
+  "payments": [
+    {
+      "transactionId": "1",
+      "userId": 5,
+      "paymentSubscriptionId": 0,
+      "couponId": 0,
+      "paymentPlatform": "string",
+      "amount": 23.22,
+      "currency": "AUD",
+      "platformCommissionAmount": 2,
+      "trial": true,
+      "billingCycleStartsAt": "2024-09-24T14:56:37.482Z",
+      "billingCycleEndsAt": "2024-09-24T14:56:37.482Z",
+      "note": "a first payment",
+      "id": 1,
+      "createdAt": "2024-09-24T14:56:37.482Z",
+      "updatedAt": "2024-09-24T14:56:37.482Z"
+    }
+  ],
+  "exercises": [
+    {
+      "name": "Exercises1",
+      "body": "don't know",
+      "subName": "dddd",
+      "id": 0,
+      "note": "dfdsff",
+      "createdAt": "2024-10-16T18:24:14.544Z",
+      "updatedAt": "2024-10-16T18:24:14.544Z"
+    }
+  ],
+  "workouts": [
+    {
+      "name": "workouts1",
+      "body": "123",
+      "sub_name": "dfds",
+      "id": 0,
+      "created_at": "2024-10-16T18:51:24.501Z",
+      "updated_at": "2024-10-16T18:51:24.501Z"
+    }
+  ],
+  "programs": [
+    {
+      "id": 1
+    }
+  ],
+  "equipments": [
+    { 
+      "id": 1,
+      "name": "DB",
+      "image": "https://rails-template.pixelforce.com.au/rails/activeStorage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBJUT09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--8778ffdec8d323851955d310e2d05c00c50ebabe/screenShot.png"
+    },
+    {
+      "id": 2,
+      "name": "BALL",
+      "image": "https://rails-template.pixelforce.com.au/rails/activeStorage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBJUT09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--8778ffdec8d323851955d310e2d05c00c50ebabe/screenShot.png"
+    },
+    {
+      "id": 3,
+      "name": "BARBELL",
+      "image": "https://rails-template.pixelforce.com.au/rails/activeStorage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBJUT09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--8778ffdec8d323851955d310e2d05c00c50ebabe/screenShot.png"
+    }
+  ],
+  "mealPlans": [
+    {
+      "id": 1,
+      "name": "Mediterranean Diet Plan",
+      "description": "A comprehensive meal plan focused on Mediterranean cuisine with fresh vegetables, healthy fats, and lean proteins",
+      "tags": [
+        { "id": 1, "name": "Mediterranean" },
+        { "id": 2, "name": "Heart Healthy" }
+      ],
+      "createdAt": "2024-12-01T10:00:00.000Z",
+      "updatedAt": "2024-12-01T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "High Protein Muscle Building",
+      "description": "Meal plan designed for muscle building with high protein content and balanced macronutrients",
+      "tags": [
+        { "id": 3, "name": "High Protein" },
+        { "id": 4, "name": "Muscle Building" }
+      ],
+      "createdAt": "2024-12-01T11:00:00.000Z",
+      "updatedAt": "2024-12-01T11:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "Weight Loss Balanced Plan",
+      "description": "Low-calorie meal plan focused on sustainable weight loss with balanced nutrition",
+      "tags": [
+        { "id": 5, "name": "Weight Loss" },
+        { "id": 6, "name": "Low Calorie" }
+      ],
+      "createdAt": "2024-12-01T12:00:00.000Z",
+      "updatedAt": "2024-12-01T12:00:00.000Z"
+    }
+  ]
+}

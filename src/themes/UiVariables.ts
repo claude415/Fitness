@@ -1,0 +1,241 @@
+export default {
+  Brand: {
+    primary: {
+      "Primary-950": "#262626",
+      "Primary-900": "#3D3D3D",
+      "Primary-800": "#454545",
+      "Primary-700": "#4F4F4F",
+      "Primary-600": "#5D5D5D",
+      "Primary-500": "#6D6D6D",
+      "Primary-400": "#999999",
+      "Primary-300": "#B0B0B0",
+      "Primary-200": "#D1D1D1",
+      "Primary-100": "#E7E7E7",
+      "Primary-50": "#F6F6F6"
+    },
+    Secondary: {
+      "Secondary-950": "#262626",
+      "Secondary-800": "#454545",
+      "Secondary-700": "#4F4F4F",
+      "Secondary-900": "#3D3D3D",
+      "Secondary-600": "#5D5D5D",
+      "Secondary-500": "#6D6D6D",
+      "Secondary-400": "#999999",
+      "Secondary-300": "#B0B0B0",
+      "Secondary-200": "#D1D1D1",
+      "Secondary-100": "#E7E7E7",
+      "Secondary-50": "#F6F6F6"
+    },
+    Tertiary: {
+      "Tertiary-950": "#262626",
+      "Tertiary-900": "#3D3D3D",
+      "Tertiary-800": "#454545",
+      "Tertiary-700": "#4F4F4F",
+      "Tertiary-600": "#5D5D5D",
+      "Tertiary-500": "#6D6D6D",
+      "Tertiary-400": "#999999",
+      "Tertiary-300": "#B0B0B0",
+      "Tertiary-200": "#D1D1D1",
+      "Tertiary-100": "#E7E7E7",
+      "Tertiary-50": "#F6F6F6"
+    },
+    Alpha: {
+      "Alpha-Black-5": "#2626260d",
+      "Alpha-Black-10": "#2626261a",
+      "Alpha-Black-20": "#26262633",
+      "Alpha-Black-40": "#26262666",
+      "Alpha-Black-60": "#26262699",
+      "Alpha-Black-80": "#262626cc",
+      "Alpha-White-5": "#f7f7f70d",
+      "Alpha-White-10": "#f7f7f71a",
+      "Alpha-White-20": "#f7f7f733",
+      "Alpha-White-40": "#f7f7f766",
+      "Alpha-White-60": "#f7f7f799",
+      "Alpha-White-80": "#f7f7f7cc"
+    },
+    Text: {
+      "Text-Text-black": "#262626",
+      "Text-Text-white": "#F7F7F7",
+      "Text-Text-primary": "#5D5D5D",
+      "Text-Text-secondary": "#5D5D5D",
+      "Text-Text-tertiary": "#5D5D5D"
+    },
+    Border: {
+      "border-Text-black": "#262626",
+      "border-Text-black-a10": "#2626261a",
+      "border-Text-primary": "#5D5D5D",
+      "border-Text-white-a10": "#f7f7f71a",
+      "border-Text-secondary": "#5D5D5D",
+      "border-Text-tertiary": "#5D5D5D"
+    }
+  },
+  System: {
+    Grayscale: {
+      "Grayscale-950": "#262626",
+      "Grayscale-900": "#3D3D3D",
+      "Grayscale-800": "#454545",
+      "Grayscale-700": "#4F4F4F",
+      "Grayscale-600-Base": "#5D5D5D",
+      "Grayscale-500": "#6D6D6D",
+      "Grayscale-400": "#999999",
+      "Grayscale-300": "#B0B0B0",
+      "Grayscale-200": "#D1D1D1",
+      "Grayscale-100": "#E7E7E7",
+      "Grayscale-50": "#F6F6F6"
+    },
+    Info: {
+      "Info-950": "#152556",
+      "Info-900": "#1A398E",
+      "Info-800": "#1940B4",
+      "Info-700": "#174DDE",
+      "Info-600-Base": "#1F63F1",
+      "Info-500": "#3583FC",
+      "Info-400": "#59A5FF",
+      "Info-300": "#90C6FF",
+      "Info-200": "#BDDCFF",
+      "Info-100": "#DAEAFF",
+      "Info-50": "#EEF6FF"
+    },
+    Error: {
+      "Error-950": "#44100B",
+      "Error-900": "#7D261F",
+      "Error-800": "#97271D",
+      "Error-700": "#B62B1F",
+      "Error-600-Base": "#DB4437",
+      "Error-500": "#EC5447",
+      "Error-400": "#F57E74",
+      "Error-300": "#FAAEA7",
+      "Error-200": "#FDCFCB",
+      "Error-100": "#FDE5E3",
+      "Error-50": "#FEF3F2"
+    },
+    Warning: {
+      "Warning-950": "#451A03",
+      "Warning-900": "#78350F",
+      "Warning-800": "#92400E",
+      "Warning-700": "#B45309",
+      "Warning-600-Base": "#D97706",
+      "Warning-500": "#F59E0B",
+      "Warning-400": "#FBBF24",
+      "Warning-300": "#FCD34D",
+      "Warning-200": "#FDE68A",
+      "Warning-100": "#FDE68A",
+      "Warning-50": "#FFFBEB"
+    },
+    Success: {
+      "Success-950": "#1a270cff",
+      "Success-900": "#36481fff",
+      "Success-800": "#3e5420ff",
+      "Success-700": "#4b6922ff",
+      "Success-600-Base": "#618828ff",
+      "Success-500": "#80ad37ff",
+      "Success-400": "#9dc655ff",
+      "Success-300": "#b8d97dff",
+      "Success-200": "#d5e9adff",
+      "Success-100": "#e9f3d4ff",
+      "Success-50": "#f5faebff"
+    }
+  },
+  Type: {
+    Size: {
+      "Size-H1": "48",
+      "Size-H2": "40",
+      "Size-H3": "33",
+      "Size-H4": "28",
+      "Size-H5": "23",
+      "Size-H6": "20",
+      "Size-Body-Large": "18",
+      "Size-Body": "16",
+      "Size-Body-Small": "13",
+      "Size-Body-Tiny": "10"
+    },
+    Weight: {
+      "Weight-Bold": "800",
+      "Weight-Regular": "500",
+      "Weight-Light": "200",
+
+      Variables: {
+        "Weight-weight-var-100": "100",
+        "Weight-weight-var-200": "200",
+        "Weight-weight-var-400": "400",
+        "Weight-weight-var-500": "500",
+        "Weight-weight-var-700": "700",
+        "Weight-weight-var-800": "800",
+        "Weight-weight-var-900": "900"
+      }
+    },
+    LineHeight: {
+      "Line-height-90": "90%",
+      "Line-height-100": "100%",
+      "Line-height-110": "110%",
+      "Line-height-120": "120%",
+      "Line-height-130": "130%",
+      "Line-height-140": "140%",
+      "Line-height-150": "150%",
+      "Line-height-160": "160%"
+    },
+    LetterSpacing: {
+      "Letter-spacing-300": "-3",
+      "Letter-spacing-250": "-2.5",
+      "Letter-spacing-200": "-2",
+      "Letter-spacing-175": "-1.75",
+      "Letter-spacing-150": "-1.5",
+      "Letter-spacing-125": "-1.25",
+      "Letter-spacing-100": "-1",
+      "Letter-spacing-75": "-0.75",
+      "Letter-spacing-50": "-0.5",
+      "Letter-spacing-25": "-0.25",
+      "Letter-spacing-0": "0",
+      "Letter-spacing+25": "0.25",
+      "Letter-spacing+50": "0.5",
+      "Letter-spacing+75": "0.75",
+      "Letter-spacing+100": "1",
+      "Letter-spacing+125": "1.25",
+      "Letter-spacing+150": "1.5",
+      "Letter-spacing+175": "1.75",
+      "Letter-spacing+200": "2",
+      "Letter-spacing+250": "2.5",
+      "Letter-spacing+300": "3"
+    },
+  },
+  Radius: {
+    "Radius-none": "0",
+    "Radius-xxs": "2",
+    "Radius-xs": "Spacing/spacing-variable/spacing-4",
+    "Radius-s": "Spacing/spacing-variable/spacing-8",
+    "Radius-m": "Spacing/spacing-variable/spacing-12",
+    "Radius-l": "Spacing/spacing-variable/spacing-20",
+    "Radius-xl": "Spacing/spacing-variable/spacing-32",
+    "Radius-infinity": "9999"
+  },
+  spacing: {
+    "Spacing-spacing-x-small": "4",
+    "Spacing-spacing-small": "8",
+    "Spacing-spacing-medium": "12",
+    "Spacing-spacing-large": "16",
+    "Spacing-spacing-X-large": "28",
+    variables: {
+      "Spacing-spacing-4": "4",
+      "Spacing-spacing-8": "8",
+      "Spacing-spacing-12": "12",
+      "Spacing-spacing-16": "16",
+      "Spacing-spacing-20": "20",
+      "Spacing-spacing-24": "24",
+      "Spacing-spacing-28": "28",
+      "Spacing-spacing-32": "32",
+      "Spacing-spacing-36": "36",
+      "Spacing-spacing-40": "40",
+      "Spacing-spacing-44": "44",
+      "Spacing-spacing-48": "48",
+      "Spacing-spacing-52": "52",
+      "Spacing-spacing-56": "56",
+      "Spacing-spacing-60": "60",
+      "Spacing-spacing-64": "64",
+      "Spacing-spacing-68": "68",
+      "Spacing-spacing-72": "72",
+      "Spacing-spacing-76": "76",
+      "Spacing-spacing-80": "80",
+      "Spacing-spacing-100": "100"
+    }
+  }
+}

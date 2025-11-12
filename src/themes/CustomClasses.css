@@ -1,0 +1,20 @@
+.page-control-wrapper {
+  display: flex;
+}
+.page-number {
+  min-width: unset;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 19.36px;
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.page-number.current {
+  background-color: #F5F5F5;
+}
+.text-center {
+  text-align: center;
+}

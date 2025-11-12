@@ -1,0 +1,17 @@
+export interface IPayment {
+  transactionId: string,
+  userId: number,
+  paymentSubscriptionId: number,
+  couponId: number,
+  paymentPlatform: string,
+  amount: number // (float),
+  currency: string,
+  platformCommissionAmount: number // (float),
+  trial: boolean,
+  billingCycleStartsAt: string // (date-time),
+  billingCycleEndsAt: string // (date-time),
+  note: string,
+  id: number,
+  createdAt: string // (date-time),
+  updatedAt: string // (date-time),
+}

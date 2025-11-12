@@ -1,0 +1,93 @@
+import BugReportIcon from '@mui/icons-material/BugReport';
+import PaidIcon from '@mui/icons-material/Paid';
+import React from 'react';
+import DumbbellIcon from '@/components/icons/DumbbellIcon';
+import SaladIcon from '@/components/icons/SaladIcon';
+import LibraryIcon from '@/components/icons/LibraryIcon';
+
+
+export interface INestRoute {
+  routeName: string
+  icon?: React.ElementType,
+  children?: Array<INestRoute>,
+  hide?: boolean
+}
+
+const routesFormNavMenu: Array<INestRoute> = [
+  {
+    routeName: 'Dashboard'
+  },
+  {
+    routeName: 'User Management',
+  },
+  {
+    routeName: 'Library',
+    icon: LibraryIcon,
+    children: [
+      { routeName: 'Fitness Programs',
+        icon: DumbbellIcon,
+        children: [
+          { routeName: 'Programs' },
+          { routeName: 'Challenges' },
+          { routeName: 'Workouts' },
+          { routeName: 'Exercises' },
+          { routeName: 'Equipments' },
+        ]
+       },
+      { routeName: 'Nutrition',
+        icon: SaladIcon,
+        children: [
+          { routeName: 'Meal Plans', icon: SaladIcon },
+          { routeName: 'Recipes', icon: SaladIcon },
+          { routeName: 'Ingredients', icon: SaladIcon },
+          { routeName: 'Macronutrients', icon: SaladIcon },
+          { routeName: 'Nutrition Units', icon: SaladIcon },
+          { routeName: 'TDEE Multipliers', icon: SaladIcon },
+          { routeName: 'Macronutrient Allocation Options', icon: SaladIcon },
+        ]
+      },
+    ]
+  },
+  {
+  routeName: 'Minimal App Versions'
+  },
+  {
+    routeName: 'Settings',
+    // icon: LibraryIcon,
+    hide: true
+    // children: [ 
+    //   {
+    //     routeName: 'Admin users',
+    //   },
+    // ]
+  },
+  {
+    routeName: 'Account Billing',
+    icon: PaidIcon,
+    children: [
+      {
+        routeName: 'Subscriptions'
+      },
+      {
+        routeName: 'Payments'
+      },
+      {
+        routeName: 'Payment Plans'
+      }
+    ]
+  },
+  {
+    routeName: 'Staging',
+    icon: BugReportIcon,
+    children: [
+      {
+        routeName: 'CKEditor',
+      },
+      {
+        routeName: 'Uploader'
+      }
+    ]
+  },
+]
+
+export default routesFormNavMenu
